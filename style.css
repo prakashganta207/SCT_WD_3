@@ -1,0 +1,160 @@
+/* --- SCT LIGHT BLUE & WHITE MINIMALIST ARENA STYLING --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc; /* Clear soft light blue-grey canvas */
+    color: #2c3e50; /* Deep slate gray for rich professional text contrast */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    background-color: #ffffff;
+    border: 1px solid #dbe3f0;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 30px;
+    box-shadow: 0 12px 35px rgba(162, 179, 207, 0.2);
+    text-align: center;
+}
+
+.game-header {
+    margin-bottom: 25px;
+}
+
+.app-tag {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #2563eb; /* Corporate Light Blue */
+    background: rgba(37, 99, 235, 0.08);
+    padding: 6px 14px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.game-header h2 {
+    font-size: 24px;
+    color: #1a2a40;
+    font-weight: 700;
+}
+
+/* Mode Selection Pills Options Buttons */
+.mode-selector {
+    display: flex;
+    background-color: #f1f5f9;
+    padding: 6px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    gap: 4px;
+}
+
+.mode-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.mode-btn.active {
+    background-color: #ffffff;
+    color: #2563eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Game Status Banner */
+.status-banner {
+    font-size: 16px;
+    font-weight: 600;
+    color: #334155;
+    background-color: #eff6ff; /* Soft sky blue tint */
+    border: 1px solid #bfdbfe;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* 3x3 Grid Matrix Layout Engine */
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+    background-color: #f1f5f9; /* Color showing through the grid cracks */
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.cell {
+    background-color: #ffffff;
+    height: 100px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.cell:hover:not(.occupied) {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+/* Clean Signature Characters Colors (No complex imagery overrides) */
+.cell.x-mark {
+    color: #2563eb; /* Solid Blue for X */
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.cell.o-mark {
+    color: #c5a059; /* Sophisticated Dull Gold for O */
+    background-color: #fdfbf7;
+    border-color: #f5e6cc;
+}
+
+.cell.occupied {
+    cursor: not-allowed;
+}
+
+/* Reset Layout Buttons Elements */
+.prime-btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border-bottom: 2px solid #1d4ed8;
+}
+
+.prime-btn:hover {
+    background-color: #1d4ed8;
+}
